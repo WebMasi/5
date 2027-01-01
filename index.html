@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1d3a">
+  <meta name="description" content="TeAviXo te ayuda a organizar tus eventos, tareas y compromisos con recordatorios claros y sencillos.">
+  <link rel="icon" href="assets/favicon.svg">
+  <title>TeAviXo | Organiza tu tiempo, no olvides tus planes</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+    :root{--navy:#0b1d3a;--blue:#2868cc;--sky:#83b7ff;--ink:#17243a;--muted:#63728a;--line:#e4ebf4;--paper:#f5f8fd}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font:16px 'DM Sans',sans-serif;background:#fff}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .topbar{height:82px;display:flex;align-items:center;justify-content:space-between}.logo{display:flex;align-items:center;gap:10px}.logo img{width:145px;height:58px;object-fit:contain;object-position:left center}.nav{display:flex;align-items:center;gap:28px;color:#52627a;font-size:14px}.nav a:hover{color:var(--blue)}.nav .nav-cta{background:var(--blue);color:white;padding:12px 19px;border-radius:10px;font-weight:700}
+    .hero{background:radial-gradient(ellipse at 78% 35%,#244b80 0%,transparent 40%),linear-gradient(125deg,#08172f,#102c55 65%,#173b6d);color:white;overflow:hidden}.hero-inner{min-height:590px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:35px;padding:64px 0}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff35;border-radius:99px;padding:8px 13px;color:#c9ddff;font-size:12px;font-weight:700;letter-spacing:.04em}.dot{width:7px;height:7px;border-radius:50%;background:#7de0c1}.hero h1{font:800 clamp(40px,5vw,62px)/1.08 Manrope,sans-serif;letter-spacing:-.04em;margin:22px 0 18px;max-width:650px}.hero h1 span{color:#8fc0ff}.hero p{font-size:18px;line-height:1.7;color:#c7d5e9;max-width:550px;margin:0 0 30px}.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#fff;color:#12305d;border-radius:11px;padding:16px 23px;font-weight:800;box-shadow:0 12px 30px #0002;transition:.2s}.cta:hover{transform:translateY(-2px);box-shadow:0 16px 34px #0003}.under-cta{font-size:12px!important;color:#9fb3d0!important;margin:14px 0 0!important}
+    .visual{position:relative;min-height:410px;display:grid;place-items:center}.glow{position:absolute;width:350px;height:350px;border-radius:50%;background:#4289e8;filter:blur(90px);opacity:.23}.mock{position:relative;width:min(390px,100%);background:#fff;color:var(--ink);border-radius:23px;padding:23px;box-shadow:0 35px 90px #0005;transform:rotate(2deg)}.mock-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.mock-brand{font:800 20px Manrope;color:#12305d}.mock-date{font-size:11px;color:#8290a4}.mock-title{font:800 22px Manrope;margin:0 0 5px}.mock-sub{font-size:12px;color:#8793a5;margin:0 0 17px}.task{display:flex;align-items:center;gap:12px;border:1px solid #edf1f6;border-radius:12px;padding:12px;margin:9px 0}.task-icon{width:37px;height:37px;display:grid;place-items:center;background:#edf4ff;border-radius:10px;color:#2868cc;font-size:17px}.task strong{display:block;font-size:12px}.task small{display:block;color:#8793a5;font-size:10px;margin-top:3px}.task .check{margin-left:auto;color:#2caa83;font-size:17px}.mock-foot{margin-top:17px;border-radius:11px;background:#eff6ff;padding:12px;color:#315b92;font-size:11px;font-weight:600}
+    section{padding:82px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.kicker{color:var(--blue);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.13em}.section-head h2{font:800 clamp(28px,3.4vw,39px)/1.2 Manrope;margin:12px 0}.section-head p{color:var(--muted);line-height:1.7;margin:0}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{border:1px solid var(--line);border-radius:17px;padding:25px;background:#fff}.feature-icon{width:47px;height:47px;border-radius:13px;background:#edf4ff;color:var(--blue);display:grid;place-items:center;font-size:21px;margin-bottom:19px}.feature h3{font:700 17px Manrope;margin:0 0 9px}.feature p{color:var(--muted);font-size:14px;line-height:1.65;margin:0}.why{background:var(--paper)}.why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}.why-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 15px 45px #17365b0a}.why-card h3{font:800 22px Manrope;margin:0 0 17px}.reason{display:flex;gap:13px;margin:17px 0}.reason b{display:block;font-size:14px;margin-bottom:4px}.reason span{color:var(--muted);font-size:13px;line-height:1.55}.tick{flex:none;width:25px;height:25px;border-radius:50%;background:#e8f7f1;color:#188c68;display:grid;place-items:center;font-weight:800}.why-copy h2{font:800 36px/1.2 Manrope;margin:12px 0}.why-copy p{color:var(--muted);line-height:1.75}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.step{text-align:center;padding:15px}.num{width:44px;height:44px;border-radius:50%;background:#eaf2ff;color:var(--blue);font:800 17px Manrope;display:grid;place-items:center;margin:0 auto 15px}.step h3{font:700 16px Manrope;margin:0 0 8px}.step p{font-size:13px;line-height:1.6;color:var(--muted);margin:0}
+    .bottom-cta{padding:0 0 82px}.cta-panel{background:linear-gradient(120deg,#102b53,#1d4c83);color:#fff;border-radius:22px;padding:48px 30px;text-align:center}.cta-panel h2{font:800 34px Manrope;margin:0 0 12px}.cta-panel p{color:#c8d8ed;margin:0 auto 25px;max-width:570px;line-height:1.6}.cta-panel .cta{background:#fff}.footer{border-top:1px solid var(--line);padding:25px 0;color:#8190a4;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer img{width:105px;height:40px;object-fit:contain;object-position:left center}
+    @media(max-width:760px){.topbar{height:70px}.nav a:not(.nav-cta){display:none}.hero-inner{grid-template-columns:1fr;padding:55px 0 40px;gap:10px}.hero{ text-align:center}.hero p{margin-left:auto;margin-right:auto;font-size:16px}.visual{min-height:360px}.mock{max-width:350px;text-align:left}.features{grid-template-columns:1fr}.why-grid{grid-template-columns:1fr;gap:30px}.steps{grid-template-columns:1fr;gap:10px}.section-head{margin-bottom:30px}section{padding:62px 0}.cta-panel{padding:38px 20px}.cta-panel h2{font-size:27px}.footer-inner{flex-direction:column;text-align:center}.footer img{object-position:center}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="logo" href="index.html" aria-label="TeAviXo, página principal"><img src="assets/teavixo-logo.webp" alt="TeAviXo"></a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#que-es">¿Qué es?</a><a href="#beneficios">Beneficios</a><a href="#como-funciona">Cómo funciona</a>
+      <a class="nav-cta" href="auth.html">Obten TeAviXo</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div>
+          <span class="eyebrow"><span class="dot"></span> ORGANIZA TU DÍA CON MÁS CLARIDAD</span>
+          <h1 id="hero-title">Tus planes importan. <span>No los dejes pasar.</span></h1>
+          <p>TeAviXo es tu espacio para organizar eventos, tareas y compromisos, y recibir recordatorios que te ayuden a estar pendiente de lo que viene.</p>
+          <a class="cta" href="auth.html">Obten TeAviXo <span aria-hidden="true">→</span></a>
+          <p class="under-cta">Crea tu cuenta y empieza a organizar tus recordatorios.</p>
+        </div>
+        <div class="visual" aria-label="Vista ilustrativa de una lista de recordatorios">
+          <div class="glow"></div>
+          <div class="mock">
+            <div class="mock-head"><span class="mock-brand">TeAviXo</span><span class="mock-date">TU ORGANIZACIÓN</span></div>
+            <h2 class="mock-title">Lo que viene</h2><p class="mock-sub">Ten presentes tus próximos compromisos.</p>
+            <div class="task"><span class="task-icon">▦</span><div><strong>Reunión de equipo</strong><small>Hoy · 10:30 a. m.</small></div><span class="check">✓</span></div>
+            <div class="task"><span class="task-icon">✎</span><div><strong>Entregar actividad</strong><small>Mañana · 8:00 a. m.</small></div><span class="check">✓</span></div>
+            <div class="task"><span class="task-icon">☆</span><div><strong>Fecha especial</strong><small>Viernes · 6:00 p. m.</small></div><span class="check">✓</span></div>
+            <div class="mock-foot">Un lugar para tener tus pendientes presentes.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="que-es">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">Conoce TeAviXo</span><h2>¿Qué es y para qué sirve?</h2><p>TeAviXo es una herramienta digital de organización personal. Te permite registrar tus próximos eventos y actividades para consultar qué tienes pendiente y prepararte con tiempo.</p></div>
+        <div class="features" id="beneficios">
+          <article class="feature"><div class="feature-icon">▦</div><h3>Organiza tus actividades</h3><p>Registra tareas, citas, reuniones, fechas importantes y otros compromisos en un solo lugar.</p></article>
+          <article class="feature"><div class="feature-icon">◷</div><h3>Recuerda lo importante</h3><p>Configura anticipos para tus recordatorios y recibe avisos en el dispositivo cuando estén disponibles y permitidos.</p></article>
+          <article class="feature"><div class="feature-icon">☁</div><h3>Consulta tu información</h3><p>Tu cuenta permite guardar tus eventos en Firebase y sincronizar los cambios para consultarlos desde tus dispositivos compatibles.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why">
+      <div class="wrap why-grid">
+        <div class="why-copy"><span class="kicker">Más orden, menos olvidos</span><h2>¿Por qué utilizar TeAviXo?</h2><p>Entre clases, trabajo, citas y asuntos personales, es fácil pasar por alto una fecha o dejar una tarea para después. Tener tus compromisos organizados te ayuda a visualizar tus prioridades y administrar mejor tu tiempo.</p><p>TeAviXo busca que planificar sea sencillo: registra lo que necesitas recordar y vuelve a tu panel cuando quieras revisar tus próximos eventos.</p></div>
+        <div class="why-card">
+          <h3>Lo que puedes conseguir</h3>
+          <div class="reason"><span class="tick">✓</span><div><b>Tener tus pendientes más claros</b><span>Reúne tus actividades y compromisos en un mismo espacio.</span></div></div>
+          <div class="reason"><span class="tick">✓</span><div><b>Prepararte con anticipación</b><span>Configura recordatorios para saber cuándo se acerca una actividad.</span></div></div>
+          <div class="reason"><span class="tick">✓</span><div><b>Llevar un mejor seguimiento</b><span>Consulta tus eventos y marca las actividades que ya completaste.</span></div></div>
+          <div class="reason"><span class="tick">✓</span><div><b>Acceder con tu propia cuenta</b><span>Tu información se guarda asociada a tu cuenta de TeAviXo.</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">Empieza en pocos pasos</span><h2>¿Cómo funciona?</h2><p>Comenzar a organizar tus recordatorios es sencillo.</p></div>
+        <div class="steps">
+          <article class="step"><span class="num">1</span><h3>Crea tu cuenta</h3><p>Entra a la página de acceso y regístrate con tu correo electrónico y una contraseña.</p></article>
+          <article class="step"><span class="num">2</span><h3>Agrega tus eventos</h3><p>Registra el nombre, la fecha y la hora de aquello que quieres tener presente.</p></article>
+          <article class="step"><span class="num">3</span><h3>Organiza y revisa</h3><p>Consulta tu panel, ajusta tus recordatorios y lleva el seguimiento de tus actividades.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bottom-cta">
+      <div class="wrap cta-panel"><h2>Empieza a organizar lo que importa.</h2><p>Crea tu cuenta en TeAviXo y dale un lugar a tus planes, actividades y fechas importantes.</p><a class="cta" href="auth.html">Obten TeAviXo <span aria-hidden="true">→</span></a></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><img src="assets/teavixo-logo.webp" alt="TeAviXo"><span>© 2026 TeAviXo. Organiza tu tiempo, recuerda lo importante.</span><a href="auth.html">Iniciar sesión</a><nav class="legal-nav"><a href="terms.html">Términos y condiciones</a><a href="privacy.html">Privacidad</a><a href="cookies.html">Cookies y ajustes</a></nav></div></footer>
+<script src="legal.js"></script></body>
+</html>

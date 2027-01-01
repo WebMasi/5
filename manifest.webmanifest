@@ -1,0 +1,8 @@
+{
+  "name": "TeAviXo - Agenda personal",
+  "short_name": "TeAviXo",
+  "start_url": "./auth.html",
+  "display": "standalone",
+  "background_color": "#f4f7fc",
+  "theme_color": "#12305d"
+}
